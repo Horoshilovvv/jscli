@@ -1,0 +1,29 @@
+{
+  "name": "textmaster-cli",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "npm@10",
+  "scripts": {
+    "lint": "echo \"lint is not configured\"",
+    "test": "node --test",
+    "test:ci": "node --test",
+    "test:unit": "node --test __tests__/unit.layer.test.js",
+    "test:integration": "node --test __tests__/integration.layer.test.js",
+    "test:critical-flow": "node --test __tests__/critical-flow.layer.test.js",
+    "test:error-edge": "node --test __tests__/error-edge.layer.test.js",
+    "test:layers": "npm run test:unit && npm run test:integration && npm run test:critical-flow && npm run test:error-edge",
+    "start": "node src/main.js",
+    "generate-prompt": "bun .github/scripts/generate-prompt.js README.md .github/scripts/system-prompt.txt"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "npm-check-updates": "^16.10.12",
+    "simple-git-hooks": "^2.8.1"
+  }
+}
